@@ -19,7 +19,7 @@ Implementasi algoritma **Neighborhood Expansion Weighted Mean-Median Filter with
 * `protocol.py` — Skenario pengujian derau *salt-and-pepper* (50%–90%) pada 20 *random seed*.
 * `utils.py` — Utilitas pembacaan citra uji (*Peppers*, *Baboon*, *Barbara*) dan penyimpanan hasil.
 
-## Kebutuhan Pustaka (Dependencies)
+## Requirements
 Pastikan pustaka Python berikut sudah terpasang sebelum menjalankan kode:
 
 ```bash
