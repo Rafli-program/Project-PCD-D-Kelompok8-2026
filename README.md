@@ -10,9 +10,12 @@ Implementasi algoritma **Neighborhood Expansion Weighted Mean-Median Filter with
 * **Rafli Ahmad** — (L0124030)
 * **Imam Dian Firmansyah** — (L0124150)
 * **Hesa Khansa Arka** — (L0124158)
-         
+
+## Data
+- `data/images`: Peppers.tiff and Baboon.tiff (512x512 color TIFF) and Barbara.jpg (512x512 color JPEG). They are converted to grayscale with OpenCV (`cv2.imread` + `COLOR_BGR2GRAY`, i.e. 0.299R + 0.587G + 0.114B rounded to 8 bits).
+     
 ## Struktur File
-* `newmamf.py` — Implementasi metode usulan **NEWMAMF** (Fase 1 *weighted mean* iteratif + Fase 2 AMF selektif $3\times3$ hingga $7\times7$ tanpa Level B).
+* `newmamf.py` — Implementasi metode usulan **NEWMAMF** (Fase 1 *weighted mean* iteratif + Fase 2 AMF selektif $3\times3$ hingga $7\times7$).
 * `newmmf.py` — Implementasi metode dasar **NEWMMF**.
 * `helpers.py` — Fungsi bantu pemrosesan citra dan indeks tepi.
 * `metrics.py` — Perhitungan metrik evaluasi **PSNR**, **SSIM**, dan **EPI**.
